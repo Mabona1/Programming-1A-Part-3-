@@ -1,0 +1,1 @@
+This is part 3 of my POE, which is basically the last part. The app name is QuickChat and it is a simple messaging app that lets users send and view messages instantly. My app is now fully functional.
